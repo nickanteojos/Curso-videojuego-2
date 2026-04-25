@@ -1,0 +1,728 @@
+fileFormatVersion: 2
+guid: 946e0e0f15bb7594395e0e64f76d2918
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6073178983367874352
+    second: gallinazo_0
+  - first:
+      213: 8248893505054890221
+    second: gallinazo_1
+  - first:
+      213: -6800567733101258715
+    second: gallinazo_2
+  - first:
+      213: -4407912524836195134
+    second: gallinazo_3
+  - first:
+      213: 2883647541024164781
+    second: gallinazo_4
+  - first:
+      213: 236238258798502261
+    second: gallinazo_5
+  - first:
+      213: 7351525056809552603
+    second: gallinazo_6
+  - first:
+      213: 3688590405373571076
+    second: gallinazo_7
+  - first:
+      213: 6061598709844673393
+    second: gallinazo_8
+  - first:
+      213: -219554792319537783
+    second: gallinazo_9
+  - first:
+      213: -8410371830773678726
+    second: gallinazo_10
+  - first:
+      213: -1535867331496906486
+    second: gallinazo_11
+  - first:
+      213: 2534755294686700741
+    second: gallinazo_12
+  - first:
+      213: -8957682718335270779
+    second: gallinazo_13
+  - first:
+      213: 283396374449855919
+    second: gallinazo_14
+  - first:
+      213: 2463212332336456225
+    second: gallinazo_15
+  - first:
+      213: 972981857972221541
+    second: gallinazo_16
+  - first:
+      213: -3491026977361791477
+    second: gallinazo_17
+  - first:
+      213: -1359364627261621725
+    second: gallinazo_18
+  - first:
+      213: 6545188162902678015
+    second: gallinazo_19
+  - first:
+      213: -5869109913659108423
+    second: gallinazo_20
+  - first:
+      213: -8997479699116222529
+    second: gallinazo_21
+  - first:
+      213: -3815023866946037991
+    second: gallinazo_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gallinazo_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 73
+        width: 38
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d86df644ebb7bba0800000000000000
+      internalID: -6073178983367874352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 73
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8d2d630f4f97270800000000000000
+      internalID: 8248893505054890221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_2
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 73
+        width: 41
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528148d7da78f91a0800000000000000
+      internalID: -6800567733101258715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_3
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 73
+        width: 42
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4b42ca9e2f3d2c0800000000000000
+      internalID: -4407912524836195134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_4
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 67
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab8c2c0926c40820800000000000000
+      internalID: 2883647541024164781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_5
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 64
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571aa0ad179474300800000000000000
+      internalID: 236238258798502261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_6
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 17
+        width: 50
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda4480d61dd50660800000000000000
+      internalID: 7351525056809552603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_7
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 17
+        width: 49
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400b4324e61803330800000000000000
+      internalID: 3688590405373571076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_8
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 17
+        width: 49
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173024f29ef1f1450800000000000000
+      internalID: 6061598709844673393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_9
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 26
+        width: 47
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d2f03641cf3fcf0800000000000000
+      internalID: -219554792319537783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_10
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 31
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d78c5416b584b80800000000000000
+      internalID: -8410371830773678726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_11
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 34
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01fff3acc08faae0800000000000000
+      internalID: -1535867331496906486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_12
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 36
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c46754c2824d2320800000000000000
+      internalID: 2534755294686700741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_13
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 41
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58088fa070befa380800000000000000
+      internalID: -8957682718335270779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_14
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 40
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad97b54083dee300800000000000000
+      internalID: 283396374449855919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_15
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 25
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122a64bc0961f2220800000000000000
+      internalID: 2463212332336456225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_16
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 21
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566755148d9b08d00800000000000000
+      internalID: 972981857972221541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_17
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 16
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b067b09d5716d8fc0800000000000000
+      internalID: -3491026977361791477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_18
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 24
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32af6dfd211922de0800000000000000
+      internalID: -1359364627261621725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_19
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 18
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9d7edc4fd25da50800000000000000
+      internalID: 6545188162902678015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_20
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 27
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b310a021abbc8ea0800000000000000
+      internalID: -5869109913659108423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_21
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 18
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7936462e7822380800000000000000
+      internalID: -8997479699116222529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gallinazo_22
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 16
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9175b0181005e0bc0800000000000000
+      internalID: -3815023866946037991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      gallinazo_0: -6073178983367874352
+      gallinazo_1: 8248893505054890221
+      gallinazo_10: -8410371830773678726
+      gallinazo_11: -1535867331496906486
+      gallinazo_12: 2534755294686700741
+      gallinazo_13: -8957682718335270779
+      gallinazo_14: 283396374449855919
+      gallinazo_15: 2463212332336456225
+      gallinazo_16: 972981857972221541
+      gallinazo_17: -3491026977361791477
+      gallinazo_18: -1359364627261621725
+      gallinazo_19: 6545188162902678015
+      gallinazo_2: -6800567733101258715
+      gallinazo_20: -5869109913659108423
+      gallinazo_21: -8997479699116222529
+      gallinazo_22: -3815023866946037991
+      gallinazo_3: -4407912524836195134
+      gallinazo_4: 2883647541024164781
+      gallinazo_5: 236238258798502261
+      gallinazo_6: 7351525056809552603
+      gallinazo_7: 3688590405373571076
+      gallinazo_8: 6061598709844673393
+      gallinazo_9: -219554792319537783
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
